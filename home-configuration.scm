@@ -493,7 +493,8 @@
            "filelight"
            "tmux"
            "openconnect"
-           "zbar"))))
+           "zbar"
+           "bitcoin-core"))))
   (services
     (append
       %base-home-services
